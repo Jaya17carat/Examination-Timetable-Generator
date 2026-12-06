@@ -1,0 +1,8 @@
+{
+  "name": "Remix VVIT University – Examination Timetable Generator",
+  "description": "Automated, clash-free examination timetable generator and university exam cell management system using graph colouring scheduling for VVIT University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

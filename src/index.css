@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vvit-orange: #F37021;
+    --vvit-orange-hover: #D95B12;
+    --vvit-orange-soft: #FFF4EC;
+    --vvit-grey-bg: #F4F4F5;
+    --vvit-grey-surface: #FFFFFF;
+    --vvit-grey-border: #E4E4E7;
+    --vvit-charcoal: #18181B;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #18181B;
+    background-color: #F4F4F5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono, .tabular-nums {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #F37021;
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  aside, .no-print {
+    display: none !important;
+  }
+  .print-full-width {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
